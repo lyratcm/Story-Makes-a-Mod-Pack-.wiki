@@ -44,3 +44,13 @@ empire sprawl from colonise + 500% (from 6 per to 30 per)
 all of your planets have 1 extra branch office slot max
 branch office cost -25%
 market fee - 10%
+
+## Fury Road
+### Required Civics:
+Barbaric despoilers and high function dystopia
+### What it does:
+Ship upkeep -25%
+gets their won diplo stance ![](https://imgur.com/a/MYAaVXp)
+Chance to evade +10
+armour hp -50%
+shield hp -75%
