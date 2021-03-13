@@ -10,7 +10,7 @@ pop growth speed increased by 20%
 10% more resources from jobs
 -20% happieness
 
-## it takes a village
+## It takes a village
 ### Required civics:
 Ascended meritocracy and Shared burdens
 ### What it does:
@@ -33,7 +33,7 @@ one metallurgist per 33 pops
 Direct Revelation and Keepers of Harmony
 ### What it does:
 All blockers give bonuses
-army defense health, damage and morale is increased by 2.5x
+army defence health, damage and morale is increased by 2.5x
 
 ## Serenissima
 ### Required civics:
