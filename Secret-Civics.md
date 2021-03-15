@@ -1,14 +1,25 @@
-Welcome to the Story Makes a Mod Pack wiki!
+Secret Civics are here to provide unique, strong playstyle bonuses that can only be seen if all of the conditions are right.
+Here are the parameters set so far by Story for the creation of new Secret Civics:
+1. The secret civic must require two civics to be selected in both the "potential" block and "possible" block
+2. The two civics must be similar in theme
+3. Each of the two civics must have at least one ethics point of requirements
 
-## Capitalist fascism
-### Require civics:
-State monopoly and Slaving despots
+## Capitalist Fascism
+Description needed.
+### Require Civics
+* State Monopoly
+  * Requires Fanatic Competitive
+  * Requires some degree of Elitism
+* Slaving Despots
+  * Requires Fanatic Elitism
+  * Requires some degree of Competitive
+  * Requires some degree of Authoritarian
 ### What it does?
-pops use 20% less amenities
-pop growth speed increased by 20%
-+20 stability
-10% more resources from jobs
--20% happieness
+* -20% Pop Amenities Usage
+* +20% Pop Growth Speed
+* +20 Stability
+* 10% Resources from Jobs
+* -20% Happiness
 
 ## It takes a village
 ### Required civics:
