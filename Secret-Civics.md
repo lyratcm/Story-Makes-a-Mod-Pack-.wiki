@@ -5,7 +5,7 @@ Here are the parameters set so far by Story for the creation of new Secret Civic
 2. The two civics must be similar in theme
 3. Each of the two civics must have at least one ethics point of requirements (and/or two points of negative requirements)
 
-### Capitalist Fascism
+## Capitalist Fascism
 > Description needed.
 
 Requires:
@@ -24,7 +24,7 @@ Effects:
 * +10% Resources from Jobs
 * -20% Happiness
 
-### Fury Road
+## Fury Road
 > Paste description here
 
 Requires:
@@ -52,7 +52,7 @@ Effects:
   * -100% Army Disengage Chance
   * -100% Ship Disengage Chance
 
-### It Takes a Village
+## It Takes a Village
 > Paste description here
 
 Requires:
@@ -72,7 +72,7 @@ Effects:
   * +X Amenities
   * +X Unity
 
-### The Hall of the Mountain King
+## The Hall of the Mountain King
 > Paste description here
 
 Requires:
@@ -88,7 +88,7 @@ Effects:
 * +1 Metallurgist per 33 Pops
 * +2 Max Mining Districts
 
-### Neopaganism
+## Neopaganism
 > Paste description here
 
 Requires;
@@ -120,7 +120,7 @@ Effects:
   * +3 Amenities
   * +X% Habitability
 
-### Serenissima
+## Serenissima
 > Paste description here
 
 Requires:
