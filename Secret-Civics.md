@@ -20,7 +20,7 @@ What it does?
 * -20% Pop Amenities Usage
 * +20% Pop Growth Speed
 * +20 Stability
-* 10% Resources from Jobs
+* +10% Resources from Jobs
 * -20% Happiness
 
 ## It takes a village
