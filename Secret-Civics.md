@@ -6,7 +6,8 @@ Here are the parameters set so far by Story for the creation of new Secret Civic
 
 ## Capitalist Fascism
 Description needed.
-### Require Civics
+
+Require Civics
 * State Monopoly
   * Requires Fanatic Competitive
   * Requires some degree of Elitism
@@ -14,7 +15,8 @@ Description needed.
   * Requires Fanatic Elitism
   * Requires some degree of Competitive
   * Requires some degree of Authoritarian
-### What it does?
+
+What it does?
 * -20% Pop Amenities Usage
 * +20% Pop Growth Speed
 * +20 Stability
